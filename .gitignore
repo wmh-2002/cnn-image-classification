@@ -1,0 +1,5 @@
+# Ignore dataset split directories
+dataset_split/
+
+# Ignore virtual environment directory
+myenv/
